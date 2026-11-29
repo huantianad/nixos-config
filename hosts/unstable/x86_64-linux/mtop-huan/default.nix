@@ -57,7 +57,7 @@
       helix.enable = true;
       vscode.enable = false;
       vim.enable = false;
-      rider.enable = true;
+      rider.enable = false;
     };
 
     hardware = {
