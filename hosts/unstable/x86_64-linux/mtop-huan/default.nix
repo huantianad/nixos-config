@@ -35,6 +35,7 @@
 
       programs = {
         aw.enable = false;
+        discord.enable = true;
         fcitx.enable = false;
         gamemode.enable = true;
         kitty.enable = true;

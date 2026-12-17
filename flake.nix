@@ -36,6 +36,10 @@
 
     disko.url = "github:nix-community/disko";
     disko.inputs.nixpkgs.follows = "nixpkgs";
+
+    nixcord.url = "github:4evy/nixcord";
+    nixcord.inputs.nixpkgs.follows = "nixpkgs";
+    nixcord.inputs.home-manager.follows = "home-manager";
   };
 
   outputs = inputs @ {
